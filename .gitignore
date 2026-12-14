@@ -1,0 +1,15 @@
+# Installed packages (re-created by `npm install`)
+node_modules/
+
+# Build output
+dist/
+.next/
+
+# Secrets / local settings (any folder)
+.env
+.env.*
+!.env.example
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
